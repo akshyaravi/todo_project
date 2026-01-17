@@ -6,7 +6,8 @@ function App() {
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
 
-  const API = "http://localhost:8000/todos";
+  // Render Backend API
+  const API = "https://todo-project-2d93.onrender.com/todos";
 
   useEffect(() => {
     fetchTodos();
@@ -59,4 +60,5 @@ function App() {
     </div>
   );
 }
+
 export default App;
